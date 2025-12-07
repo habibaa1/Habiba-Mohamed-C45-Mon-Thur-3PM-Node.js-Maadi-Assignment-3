@@ -1,0 +1,21 @@
+{
+    "1": {
+    "name": "Habiba",
+    "id": 1,
+    "email": "habiba@example.com"
+    },
+
+    "2": {
+    "name": "Mohamed",
+    "id": 2,
+    "email": "mohamed@example.com",
+    "pass": 233223
+    },
+
+    "3": {
+    "name": "Mustafa",
+    "id": 3,
+    "email": "mustafa@example.com",
+    "pass": 11
+    }
+}
